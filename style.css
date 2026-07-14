@@ -1,0 +1,14 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.box {
+    background: linear-gradient(335deg, #0dff7a, #009247);
+    border-radius:10px;
+    width:200px;
+    height:200px;
+}
